@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+.DS_Store
+
+.env
+.env.*
+
+.ipynb_checkpoints/
+
+milvus_db/volumes/
+
+data/
+
+.idea/
+.vscode/
