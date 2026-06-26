@@ -16,8 +16,6 @@ db_url = URL.create(
     database="similarity_search_service_db",
 )
 
-
-# Schema model
 # Create the base class for the table definition
 class Base(DeclarativeBase):
     __abstract__ = True

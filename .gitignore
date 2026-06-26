@@ -15,6 +15,9 @@ venv/
 milvus_db/volumes/
 
 data/
+abo-images-small.tar
+data/images/
+data/valid_image_paths.txt
 
 .idea/
 .vscode/
